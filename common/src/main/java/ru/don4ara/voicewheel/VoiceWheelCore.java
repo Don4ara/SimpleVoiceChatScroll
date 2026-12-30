@@ -141,7 +141,7 @@ final class VoiceWheelCore {
         Minecraft client = Minecraft.getInstance();
         poses.pushPose();
         poses.translate(x, y, z);
-        poses.mulPose(cameraOrientation);
+        poses.rotate(cameraOrientation);
         poses.scale(TEXT_SCALE, -TEXT_SCALE, TEXT_SCALE);
 
         int textAlpha = Math.round(255.0F * opacity);
