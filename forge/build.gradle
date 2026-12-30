@@ -50,7 +50,7 @@ processResources {
                 "version": inputs.properties.version,
                 "minecraft_version": inputs.properties.minecraft_version,
                 "forge_major": inputs.properties.forge_major,
-                "minecraft_next_version": "26.3"
+                "minecraft_next_version": project.minecraft_next_version
         )
     }
 }

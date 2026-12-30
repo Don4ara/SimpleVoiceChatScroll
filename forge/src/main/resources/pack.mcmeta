@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "voicewheel resources",
+    "min_format": [82, 0],
+    "max_format": [999, 0]
+  }
+}

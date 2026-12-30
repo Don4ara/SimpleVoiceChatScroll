@@ -13,7 +13,7 @@ public final class VoiceWheelFabric implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        LevelRenderEvents.AFTER_TRANSLUCENT_FEATURES.register(
+        LevelRenderEvents.COLLECT_SUBMITS.register(
                 VoiceWheelFabric::renderVolumeIndicators
         );
     }
